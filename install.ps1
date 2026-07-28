@@ -1,12 +1,12 @@
 # EXE Renamer Manager - Installer
-# One-liner: irm https://raw.githubusercontent.com/YOUR_USER/exe-renamer/main/install.ps1 | iex
+# One-liner: irm https://raw.githubusercontent.com/MacReyhan/exe_renamer/refs/heads/main/install.ps1 | iex
 # Or clone and run manually
 
 param(
     [switch]$RunApp
 )
 
-$RepoOwner = "YOUR_GITHUB_USERNAME"  # Change this to your GitHub username
+$RepoOwner = "MacReyhan"  # Change this to your GitHub username
 $RepoName = "exe-renamer"
 $Branch = "main"
 $InstallDir = "$env:LOCALAPPDATA\ExeRenamer"
