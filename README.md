@@ -23,7 +23,7 @@ irm https://raw.githubusercontent.com/YOUR_USERNAME/exe-renamer/main/install.ps1
 ### Alternative - Direct download and run
 ```powershell
 # Download directly
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/YOUR_USERNAME/exe-renamer/main/ExeRenamer.py" -OutFile "$env:LOCALAPPDATA\ExeRenamer\ExeRenamer.py"
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/MacReyhan/exe-renamer/main/ExeRenamer.py" -OutFile "$env:LOCALAPPDATA\ExeRenamer\ExeRenamer.py"
 
 # Run
 python "$env:LOCALAPPDATA\ExeRenamer\ExeRenamer.py"
